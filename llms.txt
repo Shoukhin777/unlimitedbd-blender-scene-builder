@@ -1,0 +1,18 @@
+# UnlimitedBD Blender Scene Builder
+
+> Build bounded synthetic 3D scenes from a validated JSON description, using Blender's own background Python interpreter for actual scene creation and optional CPU rendering.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Scene dimensions and up to 32 primitive objects with names, locations, sizes and RGB colors; operator-selected new output directory.
+
+Outputs: Validated scene plan or new .blend file and optional PNG preview.
+
+Limits: No arbitrary Python, asset import, external resources, add-on installation, AI generation or production GPU changes. Operator runs Blender 5.3 locally. CPU preview only, maximum 512 by 512 pixels, one frame.

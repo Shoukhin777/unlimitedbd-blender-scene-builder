@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-blender-scene-builder",
+  "title": "UnlimitedBD Blender Scene Builder",
+  "summary": "Build bounded synthetic 3D scenes from a validated JSON description, using Blender's own background Python interpreter for actual scene creation and optional CPU rendering.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Scene dimensions and up to 32 primitive objects with names, locations, sizes and RGB colors; operator-selected new output directory.",
+    "outputs": "Validated scene plan or new .blend file and optional PNG preview.",
+    "limitations": "No arbitrary Python, asset import, external resources, add-on installation, AI generation or production GPU changes. Operator runs Blender 5.3 locally. CPU preview only, maximum 512 by 512 pixels, one frame."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json",
+    "blender_scene.py"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "blender",
+    "3d",
+    "procedural-generation",
+    "scene-builder",
+    "rendering",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Blender",
+    "#3d",
+    "#ProceduralGeneration",
+    "#SceneBuilder",
+    "#Rendering",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Build bounded synthetic 3D scenes from a validated JSON description, using Blender's own background Python interpreter for actual scene creation and optional CPU rendering. Inputs: Scene dimensions and up to 32 primitive objects with names, locations, sizes and RGB colors; operator-selected new output directory. Outputs: Validated scene plan or new .blend file and optional PNG preview. Limits: No arbitrary Python, asset import, external resources, add-on installation, AI generation or production GPU changes. Operator runs Blender 5.3 locally. CPU preview only, maximum 512 by 512 pixels, one frame.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}
